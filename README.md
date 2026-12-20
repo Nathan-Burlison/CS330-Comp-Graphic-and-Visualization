@@ -3,7 +3,7 @@ CS330 Coursework at SNHU
 
 **Final Project Overview**
 
-View the final project files on GitHub
+[View the final project files on GitHub](https://github.com/Nathan-Burlison/CS330-Comp-Graphic-and-Visualization/tree/main/Mod%207)
 
 For my final project, I created an interactive 3D desktop scene using C++ and OpenGL. The scene includes a coffee mug and saucer, a notebook, a desk lamp, and a pencil holder. I combined basic geometric shapes, textures, lighting, and camera controls to create a realistic environment that users can explore. The project artifacts include the 3D scene source code ZIP folder and my Design Decisions document.
 
